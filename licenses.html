@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التراخيص · قدها</title>
+<link rel="stylesheet" href="page.css">
+<script>try { const t = JSON.parse(localStorage.getItem('bao:v1'))?.settings?.theme; if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#/me">→ رجوع إلى التطبيق</a>
+  <script>// زر الرجوع داخل التطبيق فقط، لا في نسخة الموقع
+  if (!/^bao:|\/\/(localhost|127\.0\.0\.1)[:/]/.test(location.href)) document.querySelector('.back').remove();</script>
+  <h1>شكر وتراخيص</h1>
+  <p class="date">مكتبات وبيانات مفتوحة المصدر يقوم عليها «قدها»، مع تراخيصها.</p>
+
+  <h2>داخل التطبيق</h2>
+  <div class="lic"><b>Hanzi Writer</b><span class="k">رسم الحروف وتمارين الكتابة بالإصبع · رخصة <bdi dir="ltr">MIT</bdi> · © 2014 David Chanin</span></div>
+  <div class="lic"><b>بيانات ضربات الحروف (Make Me a Hanzi)</b><span class="k">ترتيب ضربات 1,104 حروف من HSK 1 إلى 4 · مشتقة من خطوط Arphic بموجب <bdi dir="ltr">Arphic Public License</bdi> · © 1999 Arphic Technology</span></div>
+  <div class="lic"><b>pinyin-pro</b><span class="k">توليد البينيين للنصوص · رخصة <bdi dir="ltr">MIT</bdi> · © 2022 zh-lx</span></div>
+  <div class="lic"><b>ts-fsrs</b><span class="k">جدولة المراجعة بخوارزمية FSRS · رخصة <bdi dir="ltr">MIT</bdi> · © Open Spaced Repetition</span></div>
+  <div class="lic"><b>Transformers.js و ONNX Runtime Web</b><span class="k">تشغيل نموذج التعرّف على الكلام في نسخة الويب · رخصة <bdi dir="ltr">Apache-2.0</bdi> (Hugging Face) ورخصة <bdi dir="ltr">MIT</bdi> (Microsoft)</span></div>
+  <div class="lic"><b>Whisper</b><span class="k">نموذج التعرّف على الكلام في نسخة الويب، وفحص جودة التسجيلات · رخصة <bdi dir="ltr">MIT</bdi> · © OpenAI</span></div>
+
+  <h2>الأصوات</h2>
+  <p>كل التسجيلات الصينية مولَّدة مسبقًا ومحفوظة داخل التطبيق، بهذه النماذج المفتوحة:</p>
+  <div class="lic"><b>Qwen3-TTS</b><span class="k">الصوت الرئيسي وأصوات الشخصيات · رخصة <bdi dir="ltr">Apache-2.0</bdi> · فريق Qwen في Alibaba Cloud</span></div>
+  <div class="lic"><b>Kokoro-82M</b><span class="k">أصوات احتياطية لبعض الكلمات المفردة · رخصة <bdi dir="ltr">Apache-2.0</bdi> · hexgrad</span></div>
+
+  <h2>المحتوى</h2>
+  <p>الدروس والجمل والقصص ورسوم الشخصية من إعداد فريق «قدها»، وترتيب المفردات مبني على منهج HSK 3.0. ‏HSK علامة تخص جهتها المالكة، و«قدها» غير تابع لها.</p>
+
+  <p class="note">نصوص تراخيص المكتبات مرفقة مع ملفات التطبيق.</p>
+</main>
+</body>
+</html>
