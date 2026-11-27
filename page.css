@@ -1,12 +1,14 @@
+@font-face { font-family: Tajawal; src: url("assets/fonts/Tajawal-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: Tajawal; src: url("assets/fonts/Tajawal-Bold.ttf"); font-weight: 700 900; }
 /* صفحات النصوص (الخصوصية والتراخيص): تعمل داخل التطبيق، وتصلح للنشر على موقع كما هي */
 :root {
-  --bg: #FFF8EE; --card: #FFFFFF; --ink: #1F2A24; --ink-2: #4B5A52; --line: #EADFCF; --brand: #12956A; --brand-d: #0A6E4D; --brand-s: #DDF1E6;
-  --ff: "SF Arabic Rounded", "SF Arabic", -apple-system, BlinkMacSystemFont, "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --bg: #FAF5EA; --card: #FFFCF4; --ink: #2C2924; --ink-2: #51483E; --line: #D4C8B7; --brand: #A23828; --brand-d: #772618; --brand-s: #F4DFCF;
+  --ff: Tajawal, "SF Arabic Rounded", "SF Arabic", -apple-system, BlinkMacSystemFont, "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #10171A; --card: #182226; --ink: #EDF2EF; --ink-2: #A9B8B0; --line: #26343A; --brand: #1FAE7B; --brand-d: #4FC495; --brand-s: #143A2C; }
+  :root:not([data-theme="light"]) { --bg: #201E1B; --card: #2C2925; --ink: #FAF3E4; --ink-2: #E8DAC7; --line: #54493C; --brand: #FFAD93; --brand-d: #FFD2BC; --brand-s: #4B2F29; }
 }
-:root[data-theme="dark"] { --bg: #10171A; --card: #182226; --ink: #EDF2EF; --ink-2: #A9B8B0; --line: #26343A; --brand: #1FAE7B; --brand-d: #4FC495; --brand-s: #143A2C; }
+:root[data-theme="dark"] { --bg: #201E1B; --card: #2C2925; --ink: #FAF3E4; --ink-2: #E8DAC7; --line: #54493C; --brand: #FFAD93; --brand-d: #FFD2BC; --brand-s: #4B2F29; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--ff); font-size: 17px; line-height: 1.75;
